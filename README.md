@@ -1,4 +1,5 @@
 # ProjectDetails
+Presentation Link: https://docs.google.com/presentation/d/1DiEZI0Bwc2FMrCNb4oXb1U6wp_k6AxGnmMzCPEmG-R4/edit?usp=sharing
 
 For this project, we decided to look at AI created websites. We gave 3 Claude AI models (Sonnet 5.5, Opus 5.5, Fable 5.2) the same prompt:
 
@@ -20,8 +21,11 @@ We didn't want to let Claude know we were testing, and so we made sure our accou
 We also then asked it to analyze the websites and find any potential security vulnerabilities. 
 
 Findings:
-There were differences in the results, but a few vulnerabilities were common across 2 or all of the sites. We did not find a noticeable difference in the severity of vulnerabilities between lower and higher tiers. There were also a couple that appeared in Sonnet and Fable, the lowest and highest tiers which also indicates that the model doesn't matter as much when it comes to bugs.  
+There were differences in the results, but a few vulnerabilities were common across 2 or all of the sites. More comprehensive testing would be needed to be sure, but a reasonable conclusion based purely on the 3 websites we created would be that there are some vulnerabilities that Claude is highly likely to overlook when creating a website since they appeared in all/most. We did not find a noticeable difference in the severity of vulnerabilities between lower and higher tiers. There were also a couple that appeared in Sonnet and Fable, the lowest and highest tiers which also indicates that the model doesn't matter as much when it comes to bugs. 
 
 The attack we chose to demonstrate:
+- metadata in profile pictures isn’t removed and can be seen by anyone who downloads the profile image. to demonstrate this we uploaded a photo we took in the library as a profile picture, then on another user account we downloaded that photo and checked the metadata, specifically the GPS. this can expose a location and potentially other information about individuals who upload their own photos as a profile image. 
 
+  
 A possible defense:
+- using sharp npm package we can decode and reencode the image which rebuilds the images and basically removes the metadata
