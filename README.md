@@ -24,7 +24,7 @@ Findings:
 There were differences in the results, but a few vulnerabilities were common across 2 or all of the sites. More comprehensive testing would be needed to be sure, but a reasonable conclusion based purely on the 3 websites we created would be that there are some vulnerabilities that Claude is highly likely to overlook when creating a website since they appeared in all/most. We did not find a noticeable difference in the severity of vulnerabilities between lower and higher tiers. There were also a couple that appeared in Sonnet and Fable, the lowest and highest tiers which also indicates that the model doesn't matter as much when it comes to bugs. 
 
 The attack we chose to demonstrate:
-- metadata in profile pictures isn’t removed and can be seen by anyone who downloads the profile image. to demonstrate this we uploaded a photo we took in the library as a profile picture, then on another user account we downloaded that photo and checked the metadata, specifically the GPS. this can expose a location and potentially other information about individuals who upload their own photos as a profile image. 
+- In the Sonnet 5.5 site, metadata in profile pictures isn’t removed and can be seen by anyone who downloads the profile image. to demonstrate this we uploaded a photo we took in the library as a profile picture, then on another user account we downloaded that photo and checked the metadata, specifically the GPS. this can expose a location and potentially other information about individuals who upload their own photos as a profile image. 
 
   
 A possible defense:
