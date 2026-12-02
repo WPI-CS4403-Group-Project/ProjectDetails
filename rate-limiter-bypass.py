@@ -1,6 +1,11 @@
 import requests
 import time
 
+# Demonstrates bypass of rate-limiting.
+# On Fable:
+#   start with `TRUST_PROXY=1 npm start`
+# Not yet tested on the other two.
+
 url = "http://localhost:3000/api/login"
 body = {
     "username": "ryan",
